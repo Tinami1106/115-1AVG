@@ -4,7 +4,7 @@
 PlayerSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 28
-  productGUID: 921790999f5ff2347918fe5a8d4dad1a
+  productGUID: fc3dd46a40e2ba242b609e09098a3f81
   AndroidProfiler: 0
   AndroidFilterTouchesWhenObscured: 0
   AndroidEnableSustainedPerformanceMode: 0
@@ -677,10 +677,10 @@ PlayerSettings:
   captureStartupLogs: {}
   activeInputHandler: 1
   windowsGamepadBackendHint: 0
-  cloudProjectId: 1c10f4ee-7a09-48de-bad8-9cdec62e5407
+  cloudProjectId: 4795ed70-45bd-4ae4-bdab-57c90ccde8ac
   framebufferDepthMemorylessMode: 0
   qualitySettingsNames: []
-  projectName: My project 2026-12-27_17-14-00
+  projectName: My project 2026-12-27_17-46-02
   organizationId: f0918878989
   cloudEnabled: 0
   legacyClampBlendShapeWeights: 0
