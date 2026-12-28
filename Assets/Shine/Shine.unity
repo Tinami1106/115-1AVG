@@ -4575,7 +4575,7 @@ MonoBehaviour:
   m_text: ver 0.0
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 2a2c39cdb5574b747b4cf293965d866f, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 536457fabed465b4ea361ae1e9561d16, type: 2}
+  m_sharedMaterial: {fileID: -1686075178704036061, guid: 2a2c39cdb5574b747b4cf293965d866f, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4621,7 +4621,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -5797,7 +5797,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 25, y: -7}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &323514501
@@ -5841,17 +5841,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Start Game
+  m_text: "\u904A\u6232\u958B\u59CB\n"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2a2c39cdb5574b747b4cf293965d866f, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 536457fabed465b4ea361ae1e9561d16, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6aa0359f18bdfd04fb23cb597f282ac9, type: 2}
+  m_sharedMaterial: {fileID: 2438746681605350250, guid: 6aa0359f18bdfd04fb23cb597f282ac9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -5875,7 +5875,7 @@ MonoBehaviour:
   m_fontSizeMin: 0
   m_fontSizeMax: 0
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -5890,7 +5890,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 0
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -8440,6 +8440,7 @@ GameObject:
   - component: {fileID: 456724014}
   - component: {fileID: 456724018}
   - component: {fileID: 456724019}
+  - component: {fileID: 456724020}
   m_Layer: 0
   m_Name: AdvEngine
   m_TagString: Untagged
@@ -8912,6 +8913,26 @@ MonoBehaviour:
   engine: {fileID: 456724002}
   targets:
   - {fileID: 1083959040}
+--- !u!114 &456724020
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 456724000}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 075ecbc762c50c14ca4d57bf3ad22f54, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  engine: {fileID: 0}
+  mask: 1
+  mainColor: {r: 1, g: 1, b: 1, a: 1}
+  subColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+  fadeTime: 0.2
+  noGrayoutCharacters: []
+  enableChangeOrder: 0
+  orderOffset: 100
 --- !u!1 &462686638
 GameObject:
   m_ObjectHideFlags: 0
@@ -16093,8 +16114,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 424, y: -260}
-  m_SizeDelta: {x: 160, y: 60}
+  m_AnchoredPosition: {x: 425.99997, y: -299.14}
+  m_SizeDelta: {x: 226.79, y: 85.05}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &890588583
 MonoBehaviour:
@@ -16172,7 +16193,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 5840e67d64268534796a78c86ab22a30, type: 3}
+  m_Sprite: {fileID: -1750385860022235641, guid: 7f84c4c0c33e35b4a916c9274ad6362c, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -21924,8 +21945,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 424, y: -80}
-  m_SizeDelta: {x: 160, y: 60}
+  m_AnchoredPosition: {x: 426, y: -44}
+  m_SizeDelta: {x: 226.79, y: 85.05}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1168317815
 MonoBehaviour:
@@ -25656,7 +25677,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 23, y: -5}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1420716974
@@ -25692,17 +25713,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Config
+  m_text: "\u904A\u6232\u8A2D\u7F6E"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2a2c39cdb5574b747b4cf293965d866f, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 536457fabed465b4ea361ae1e9561d16, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6aa0359f18bdfd04fb23cb597f282ac9, type: 2}
+  m_sharedMaterial: {fileID: 2438746681605350250, guid: 6aa0359f18bdfd04fb23cb597f282ac9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -25726,7 +25747,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -25741,7 +25762,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -26565,7 +26586,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 23, y: -7}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1481932005
@@ -26609,17 +26630,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Load
+  m_text: "\u904A\u6232\u9032\u5EA6"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2a2c39cdb5574b747b4cf293965d866f, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 536457fabed465b4ea361ae1e9561d16, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6aa0359f18bdfd04fb23cb597f282ac9, type: 2}
+  m_sharedMaterial: {fileID: 2438746681605350250, guid: 6aa0359f18bdfd04fb23cb597f282ac9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -26643,7 +26664,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -26658,7 +26679,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -27221,7 +27242,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0, y: 0}
   m_AnchorMax: {x: 1, y: 1}
-  m_AnchoredPosition: {x: 0, y: 0}
+  m_AnchoredPosition: {x: 24, y: -5}
   m_SizeDelta: {x: 0, y: 0}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1517643638
@@ -27265,17 +27286,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Gallery
+  m_text: "\u8A18\u61B6\u6B98\u9801"
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 2a2c39cdb5574b747b4cf293965d866f, type: 2}
-  m_sharedMaterial: {fileID: 5448154608910584420, guid: 536457fabed465b4ea361ae1e9561d16, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 6aa0359f18bdfd04fb23cb597f282ac9, type: 2}
+  m_sharedMaterial: {fileID: 2438746681605350250, guid: 6aa0359f18bdfd04fb23cb597f282ac9, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -27299,7 +27320,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -27314,7 +27335,7 @@ MonoBehaviour:
   m_linkedTextComponent: {fileID: 0}
   parentLinkedComponent: {fileID: 0}
   m_enableKerning: 1
-  m_ActiveFontFeatures: 00000000
+  m_ActiveFontFeatures: 6e72656b
   m_enableExtraPadding: 0
   checkPaddingRequired: 0
   m_isRichText: 1
@@ -29821,8 +29842,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 424, y: -140}
-  m_SizeDelta: {x: 160, y: 60}
+  m_AnchoredPosition: {x: 425.99997, y: -129.04999}
+  m_SizeDelta: {x: 226.79, y: 85.05}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1660411218
 MonoBehaviour:
@@ -29900,7 +29921,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 5840e67d64268534796a78c86ab22a30, type: 3}
+  m_Sprite: {fileID: -108148288130730740, guid: cf61183e2053bc543a185be57a4065f8, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -31007,7 +31028,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 0
+  m_IsActive: 1
 --- !u!224 &1733304332
 RectTransform:
   m_ObjectHideFlags: 0
@@ -31244,8 +31265,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 424, y: -200}
-  m_SizeDelta: {x: 160, y: 60}
+  m_AnchoredPosition: {x: 425.99997, y: -214.09999}
+  m_SizeDelta: {x: 226.79, y: 85.05}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1744874855
 MonoBehaviour:
@@ -31323,7 +31344,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 5840e67d64268534796a78c86ab22a30, type: 3}
+  m_Sprite: {fileID: -8438189608213109776, guid: e4c3ad1da72580c4a8f939b351d067b4, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
