@@ -405,9 +405,54 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 12
+      debugIndex: 12
+      strings:
+      - CG6
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG6.jpg
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 13
+      debugIndex: 13
+      strings:
+      - CG7
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG7.jpg
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 14
+      debugIndex: 14
+      strings:
+      - CG8
+      - Event
+      - 
+      - 
+      - 
+      - 
+      - 
+      - 
+      - CG8.jpg
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Texture
     type: 1
-    textLength: 288
+    textLength: 333
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3e20155464f2c4345a64b6d484495c90, type: 3}
   - rows:
