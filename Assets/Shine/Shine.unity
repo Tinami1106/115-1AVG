@@ -8925,11 +8925,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 075ecbc762c50c14ca4d57bf3ad22f54, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  engine: {fileID: 0}
-  mask: 1
+  engine: {fileID: 456724002}
+  mask: 5
   mainColor: {r: 1, g: 1, b: 1, a: 1}
   subColor: {r: 0.5, g: 0.5, b: 0.5, a: 1}
-  fadeTime: 0.2
+  fadeTime: 0.25
   noGrayoutCharacters: []
   enableChangeOrder: 0
   orderOffset: 100
@@ -31066,7 +31066,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   prevView: {fileID: 0}
-  bgm: {fileID: 0}
+  bgm: {fileID: 8300000, guid: 8a5e63fad2cdc9942a262d6e7dd3671c, type: 3}
   introTime: 0
   fadeInTime: 0
   isStopBgmIfNoneBgm: 0
