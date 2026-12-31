@@ -659,9 +659,17 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 1
+      debugIndex: 1
+      strings:
+      - "\u7C92\u5B501"
+      - Particle System
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Particle
     type: 1
-    textLength: 13
+    textLength: 31
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3e20155464f2c4345a64b6d484495c90, type: 3}
   - rows:
@@ -900,9 +908,29 @@ MonoBehaviour:
       isEmpty: 0
       isCommentOut: 0
       debugInfo: 
+    - rowIndex: 2
+      debugIndex: 2
+      strings:
+      - BGM3
+      - Ambience
+      - Ambience
+      - BGM3.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
+    - rowIndex: 3
+      debugIndex: 3
+      strings:
+      - BGM4
+      - BGM4
+      - Bgm
+      - BGM4.mp3
+      isEmpty: 0
+      isCommentOut: 0
+      debugInfo: 
     name: Assets/Shine/Scenarios/Shine.xls:Sound
     type: 1
-    textLength: 56
+    textLength: 103
     headerRow: 0
     sourceAssetInEditor: {fileID: 102900000, guid: 3e20155464f2c4345a64b6d484495c90, type: 3}
   - rows:
